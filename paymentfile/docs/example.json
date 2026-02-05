@@ -1,0 +1,55 @@
+{
+  "bankOwner": {
+    "swiftCode": "UGBIROBUXXX",
+    "currency": "RON",
+    "accountIBAN": "RO49UGBI1B31007593840000",
+    "account": "0001012345",
+    "legalName": "GARANTI BANK",
+    "bankCode": "UGBI",
+    "bankCodeValue": "348410007",
+    "bankName": "GARANTI BANK",
+    "internalUser": "17271"
+  },
+  "transactions": [
+    {
+      "id": 1,
+      "batchID": 100,
+      "refType": 1,
+      "refID": 1001,
+      "amount": 1000.50,
+      "fee": 0.00,
+      "refund": 0.00,
+      "currency": "RON",
+      "destIBAN": "RO49AAAA1B31007593840000",
+      "destName": "John Doe",
+      "destDesc": "Payment for services",
+      "senderDesc": "BatchId : 100",
+      "status": 1,
+      "payDatetime": "2025-01-15T10:30:00Z",
+      "bchdhCount": 1,
+      "regDatetime": "2025-01-15T09:00:00Z",
+      "flags": 0,
+      "cmpCode": "12345678"
+    },
+    {
+      "id": 2,
+      "batchID": 100,
+      "refType": 1,
+      "refID": 1002,
+      "amount": 2500.75,
+      "fee": 0.00,
+      "refund": 0.00,
+      "currency": "RON",
+      "destIBAN": "RO49BBBB1B31007593840000",
+      "destName": "Jane Smith",
+      "destDesc": "Payment for products",
+      "senderDesc": "BatchId : 100",
+      "status": 1,
+      "payDatetime": "2025-01-15T10:30:00Z",
+      "bchdhCount": 1,
+      "regDatetime": "2025-01-15T09:00:00Z",
+      "flags": 0,
+      "cmpCode": "87654321"
+    }
+  ]
+}
